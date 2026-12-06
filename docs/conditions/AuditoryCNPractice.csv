@@ -1,0 +1,9 @@
+﻿TrialID,Phase,TestLanguage,Folder,AudioIndex,ExpectedToken,ExpectedFilenameStem,Stimulus,JapaneseWord,Animacy,AnimacyCode,Lexicality,LexicalityCode,MaterialGroup,TrialType,AudioFile,CorrectAns
+AUD_PR_CN_006,AuditoryTest,CN,练习材料-中文,6,桥云,006_桥云,桥云,,,,假词,0,Practice,Practice,语音材料/练习材料-中文/006_桥云.wav,j
+AUD_PR_CN_004,AuditoryTest,CN,练习材料-中文,4,牙刷,004_牙刷,牙刷,,,,真词,1,Practice,Practice,语音材料/练习材料-中文/004_牙刷.wav,f
+AUD_PR_CN_002,AuditoryTest,CN,练习材料-中文,2,河流,002_河流,河流,,,,真词,1,Practice,Practice,语音材料/练习材料-中文/002_河流.wav,f
+AUD_PR_CN_007,AuditoryTest,CN,练习材料-中文,7,鞋雨,007_鞋雨,鞋雨,,,,假词,0,Practice,Practice,语音材料/练习材料-中文/007_鞋雨.wav,j
+AUD_PR_CN_003,AuditoryTest,CN,练习材料-中文,3,雨伞,003_雨伞,雨伞,,,,真词,1,Practice,Practice,语音材料/练习材料-中文/003_雨伞.wav,f
+AUD_PR_CN_005,AuditoryTest,CN,练习材料-中文,5,灯床,005_灯床,灯床,,,,假词,0,Practice,Practice,语音材料/练习材料-中文/005_灯床.wav,j
+AUD_PR_CN_008,AuditoryTest,CN,练习材料-中文,8,墙米,008_墙米,墙米,,,,假词,0,Practice,Practice,语音材料/练习材料-中文/008_墙米.wav,j
+AUD_PR_CN_001,AuditoryTest,CN,练习材料-中文,1,月亮,001_月亮,月亮,,,,真词,1,Practice,Practice,语音材料/练习材料-中文/001_月亮.wav,f

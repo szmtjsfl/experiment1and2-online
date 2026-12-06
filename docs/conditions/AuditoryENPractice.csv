@@ -1,0 +1,9 @@
+﻿TrialID,Phase,TestLanguage,Folder,AudioIndex,ExpectedToken,ExpectedFilenameStem,Stimulus,JapaneseWord,Animacy,AnimacyCode,Lexicality,LexicalityCode,MaterialGroup,TrialType,AudioFile,CorrectAns
+AUD_PR_EN_003,AuditoryTest,EN,练习材料-英语,3,music,003_music,music,,,,真词,1,Practice,Practice,语音材料/练习材料-英语/003_music.wav,f
+AUD_PR_EN_005,AuditoryTest,EN,练习材料-英语,5,flarm,005_flarm,flarm,,,,假词,0,Practice,Practice,语音材料/练习材料-英语/005_flarm.wav,j
+AUD_PR_EN_002,AuditoryTest,EN,练习材料-英语,2,garden,002_garden,garden,,,,真词,1,Practice,Practice,语音材料/练习材料-英语/002_garden.wav,f
+AUD_PR_EN_004,AuditoryTest,EN,练习材料-英语,4,yellow,004_yellow,yellow,,,,真词,1,Practice,Practice,语音材料/练习材料-英语/004_yellow.wav,f
+AUD_PR_EN_008,AuditoryTest,EN,练习材料-英语,8,smoop,008_smoop,smoop,,,,假词,0,Practice,Practice,语音材料/练习材料-英语/008_smoop.wav,j
+AUD_PR_EN_007,AuditoryTest,EN,练习材料-英语,7,brone,007_brone,brone,,,,假词,0,Practice,Practice,语音材料/练习材料-英语/007_brone.wav,j
+AUD_PR_EN_001,AuditoryTest,EN,练习材料-英语,1,window,001_window,window,,,,真词,1,Practice,Practice,语音材料/练习材料-英语/001_window.wav,f
+AUD_PR_EN_006,AuditoryTest,EN,练习材料-英语,6,nustel,006_nustel,nustel,,,,假词,0,Practice,Practice,语音材料/练习材料-英语/006_nustel.wav,j

@@ -1,0 +1,9 @@
+﻿TrialID,Stimulus,Lexicality,LexicalityCode,CorrectAns
+P_CN_01,月亮,真词,1,f
+P_CN_02,河流,真词,1,f
+P_CN_05,灯床,假词,0,j
+P_CN_03,雨伞,真词,1,f
+P_CN_06,桥云,假词,0,j
+P_CN_08,墙米,假词,0,j
+P_CN_07,鞋雨,假词,0,j
+P_CN_04,牙刷,真词,1,f
