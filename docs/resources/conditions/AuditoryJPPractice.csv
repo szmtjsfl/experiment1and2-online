@@ -1,0 +1,9 @@
+﻿TrialID,Phase,TestLanguage,Folder,AudioIndex,ExpectedToken,ExpectedFilenameStem,Stimulus,JapaneseWord,Animacy,AnimacyCode,Lexicality,LexicalityCode,MaterialGroup,TrialType,AudioFile,CorrectAns
+AUD_PR_JP_004,AuditoryStudy,JP,练习材料-日语,4,ひまわり,004_ひまわり,ひまわり,ひまわり,生命性,1,,,Practice,Practice,语音材料/练习材料-日语/004_ひまわり.wav,f
+AUD_PR_JP_007,AuditoryStudy,JP,练习材料-日语,7,いし,007_いし,いし,いし,非生命性,0,,,Practice,Practice,语音材料/练习材料-日语/007_いし.wav,j
+AUD_PR_JP_005,AuditoryStudy,JP,练习材料-日语,5,ゆき,005_ゆき,ゆき,ゆき,非生命性,0,,,Practice,Practice,语音材料/练习材料-日语/005_ゆき.wav,j
+AUD_PR_JP_008,AuditoryStudy,JP,练习材料-日语,8,くすり,008_くすり,くすり,くすり,非生命性,0,,,Practice,Practice,语音材料/练习材料-日语/008_くすり.wav,j
+AUD_PR_JP_002,AuditoryStudy,JP,练习材料-日语,2,にわとり,002_にわとり,にわとり,にわとり,生命性,1,,,Practice,Practice,语音材料/练习材料-日语/002_にわとり.wav,f
+AUD_PR_JP_003,AuditoryStudy,JP,练习材料-日语,3,ぶた,003_ぶた,ぶた,ぶた,生命性,1,,,Practice,Practice,语音材料/练习材料-日语/003_ぶた.wav,f
+AUD_PR_JP_006,AuditoryStudy,JP,练习材料-日语,6,みち,006_みち,みち,みち,非生命性,0,,,Practice,Practice,语音材料/练习材料-日语/006_みち.wav,j
+AUD_PR_JP_001,AuditoryStudy,JP,练习材料-日语,1,ひつじ,001_ひつじ,ひつじ,ひつじ,生命性,1,,,Practice,Practice,语音材料/练习材料-日语/001_ひつじ.wav,f

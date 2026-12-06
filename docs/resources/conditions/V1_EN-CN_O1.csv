@@ -1,0 +1,23 @@
+﻿BlockIndex,TestLanguage,languageName,practiceFile,testFile,hintText,blockInstruction,breakText
+1,EN,英文,conditions/ENPractice.csv,conditions/V1_ENTest_O1.csv,F：真词　　J：假词,"词汇判断：英文
+
+屏幕中央会出现一个英文词或假词。
+请判断它是不是英文中真实存在的词。
+
+真词 = 按 F 键
+假词 = 按 J 键
+
+接下来先进行8题练习；练习有反馈，正式实验没有反馈。","本语言区块已经结束。
+
+请稍作休息，准备好后按空格键继续。"
+2,CN,中文,conditions/CNPractice.csv,conditions/V1_CNTest_O1.csv,F：真词　　J：假词,"词汇判断：中文
+
+屏幕中央会出现一个中文词或假词。
+请判断它是不是中文中真实存在的词。
+
+真词 = 按 F 键
+假词 = 按 J 键
+
+接下来先进行8题练习；练习有反馈，正式实验没有反馈。","本语言区块已经结束。
+
+请稍作休息，准备好后按空格键继续。"
